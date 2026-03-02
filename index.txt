@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RapidCare EMT Transport</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            color: #333;
+        }
+
+        header {
+            background: #d62828;
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 18px;
+        }
+
+        .cta-button {
+            background: white;
+            color: #d62828;
+            padding: 12px 25px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            display: inline-block;
+            margin-top: 20px;
+        }
+
+        section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .services {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>RapidCare EMT Transport</h1>
+    <p>Fast, Reliable & Professional Medical Transportation in Lagos</p>
+    <a href="#contact" class="cta-button">Book Now</a>
+</header>
+
+<section>
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Emergency Transport</h3>
+            <p>Quick ambulance response for urgent medical situations.</p>
+        </div>
+        <div class="card">
+            <h3>Non-Emergency Transport</h3>
+            <p>Safe transport to hospitals, clinics, and appointments.</p>
+        </div>
+        <div class="card">
+            <h3>Event Medical Support</h3>
+            <p>On-site EMT support for events and gatherings.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Call: +234 800 000 0000</p>
+    <p>Email: info@rapidcareemt.com</p>
+    <a href="tel:+2348000000000" class="cta-button">Call Now</a>
+</section>
+
+<footer>
+    <p>©️ 2026 RapidCare EMT Transport | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
